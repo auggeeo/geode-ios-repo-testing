@@ -40,7 +40,7 @@
             "versions": [
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit 36178eb. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit 36178eb. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "36178eb",
@@ -202,7 +202,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit JIT Ena. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit JIT Ena. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "JIT Ena",
@@ -212,7 +212,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit rt (Exp. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit rt (Exp. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "rt (Exp",
@@ -222,7 +222,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit om not . Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit om not . Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "om not ",
@@ -232,7 +232,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit Expect . Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit Expect . Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "Expect ",
@@ -242,7 +242,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit e for G. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit e for G. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "e for G",
@@ -252,7 +252,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit pre-rel. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit pre-rel. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "pre-rel",
@@ -262,7 +262,7 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit NOT ask. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATABLE. Nightly Commit NOT ask. Stable versions should be in changelog.",
                     "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "NOT ask",
