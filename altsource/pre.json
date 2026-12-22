@@ -40,10 +40,10 @@
             "versions": [
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit 6178eb9. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit 36178eb. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "6178eb9",
+                    "commit": "36178eb",
                     "date": "2026-12-22T04:38:46Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/nightly/com.geode.launcher_36178eb.ipa",
                     "size": 13258065
@@ -202,70 +202,70 @@
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit IT Enab. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit JIT Ena. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "IT Enab",
+                    "commit": "JIT Ena",
                     "date": "2025-04-18T22:41:27Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.5.0/com.geode.launcher_0.5.0.ipa",
                     "size": 2974464
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit t (Expe. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit rt (Exp. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "t (Expe",
+                    "commit": "rt (Exp",
                     "date": "2025-04-09T22:27:47Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.4.0/com.geode.launcher_0.4.0.ipa",
                     "size": 2965101
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit m not i. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit om not . Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "m not i",
+                    "commit": "om not ",
                     "date": "2025-04-06T15:55:22Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.3.2/com.geode.launcher_0.3.2.ipa",
                     "size": 2973169
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit xpect b. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit Expect . Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "xpect b",
+                    "commit": "Expect ",
                     "date": "2025-04-06T15:01:37Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.3.1/com.geode.launcher_0.3.1.ipa",
                     "size": 2973084
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit  for Ge. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit e for G. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": " for Ge",
+                    "commit": "e for G",
                     "date": "2025-04-06T02:41:22Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.3.0/com.geode.launcher_0.3.0.ipa",
                     "size": 2972606
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit re-rele. Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit pre-rel. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "re-rele",
+                    "commit": "pre-rel",
                     "date": "2025-04-03T20:08:07Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.2.0/com.geode.launcher_0.2.0.ipa",
                     "size": 2963694
                 },
                 {
                     "minOSVersion": "14.0",
-                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit OT ask . Stable versions should be in changelog.",
+                    "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit NOT ask. Stable versions should be in changelog.",
                     "version": "1.6.1",
                     "advertisedVersion": "nightly",
-                    "commit": "OT ask ",
+                    "commit": "NOT ask",
                     "date": "2025-04-01T14:27:55Z",
                     "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v0.1.0/com.geode.launcher_0.1.0.ipa",
                     "size": 2962758
