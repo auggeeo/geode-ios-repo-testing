@@ -41,7 +41,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit 36178eb. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "36178eb",
                     "date": "2026-12-22T04:38:46Z",
@@ -203,7 +203,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit JIT Ena. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "JIT Ena",
                     "date": "2025-04-18T22:41:27Z",
@@ -213,7 +213,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit rt (Exp. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "rt (Exp",
                     "date": "2025-04-09T22:27:47Z",
@@ -223,7 +223,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit om not . Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "om not ",
                     "date": "2025-04-06T15:55:22Z",
@@ -233,7 +233,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit Expect . Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "Expect ",
                     "date": "2025-04-06T15:01:37Z",
@@ -243,7 +243,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit e for G. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "e for G",
                     "date": "2025-04-06T02:41:22Z",
@@ -253,7 +253,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit pre-rel. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "pre-rel",
                     "date": "2025-04-03T20:08:07Z",
@@ -263,7 +263,7 @@
                 {
                     "minOSVersion": "14.0",
                     "localizedDescription": "THIS WILL ALWAYS BE UPDATEABLE. Nightly Commit NOT ask. Stable versions should be in changelog.",
-                    "version": "1.6.1",
+                    "version": "999999999.9.9",
                     "advertisedVersion": "nightly",
                     "commit": "NOT ask",
                     "date": "2025-04-01T14:27:55Z",
